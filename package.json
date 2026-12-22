@@ -1,0 +1,7 @@
+{
+  "name": "job-portal-bun",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "scripts": { "dev": "bun --watch server.ts", "start": "bun server.ts" }
+}
